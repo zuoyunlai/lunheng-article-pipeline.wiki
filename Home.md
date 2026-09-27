@@ -1,4 +1,3 @@
-Welcome to the lunheng-article-pipeline wiki!
 > ⚠️ **本 wiki 是导读（派生视图），不是真源。** 判据、清单、项数/类数/档位一律以仓库内对应「真源」文件为准；本 wiki 只给结论 + 指针，**不复述易漂移的数字**。发现 wiki 与仓库不一致时，**以仓库为准**。
 >
 > 对应版本：**v2.14.3**（2026-09-27）。此后版本以 [`CHANGELOG.md`](https://github.com/zuoyunlai/lunheng-article-pipeline/blob/master/CHANGELOG.md) 首节为准。
